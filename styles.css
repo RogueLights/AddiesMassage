@@ -152,8 +152,9 @@ html.high-contrast .headshot { border: 2px solid #000; }
 .photo-grid figcaption { margin-top: .6rem; font-weight: 600; color: var(--ink-soft); }
 @media (min-width: 44rem) { .photo-grid { grid-template-columns: repeat(3, 1fr); } }
 
-.contact-list { list-style: none; padding: 0; font-size: 1.1rem; }
-.contact-list li { margin-bottom: .5rem; }
+.contact-list { list-style: none; padding: 0; font-size: 1.4rem; font-weight: 700; }
+.contact-list li { margin-bottom: .6rem; overflow-wrap: anywhere; }
+.contact-list a { font-weight: 700; }
 
 /* Footer */
 .site-footer { background: var(--blue-900); color: var(--white); padding: 2rem 0; font-size: .95rem; }
